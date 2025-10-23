@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo List (Array Methods)</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+  integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+   crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    #todoContainer {
+      max-width: 400px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      background: #f2f2f2;
+      padding: 1px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 5px;
+    }
+    button {
+      margin-left: 5px;
+      cursor: pointer;
+    }
+    .can{
+        cursor: pointer;
+        color: red;
+    }
+    #taskList{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="todoContainer">
+    <h2>My To-Do List</h2>
+    <input id="taskInput" type="text" placeholder="Enter a new task" />
+    <button onclick="addBtn()">Add Task</button>
+
+    <ul id="taskList"></ul>
+</div>
+<script src="scripts.js"></script>
+  
+</body>
+</html>
+
+
